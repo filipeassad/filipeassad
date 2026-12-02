@@ -30,6 +30,12 @@ I enjoy backend development, distributed systems, and understanding how things w
   <img src="https://img.shields.io/badge/New_Relic-1b1040?style=for-the-badge&logo=newrelic&logoColor=b794ff" alt="New Relic">
 </p>
 
+### GitHub stats
+
+| ![Filipe's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=filipeassad&theme=dark&bg_color=1b1040&border_color=986DFF&title_color=b794ff&text_color=ffffff&icon_color=986DFF&chart_color=b794ff) | ![Filipe's GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=filipeassad&theme=dark&bg_color=1b1040&border_color=986DFF&title_color=b794ff&text_color=ffffff&icon_color=986DFF&chart_color=b794ff) |
+| :-: | :-: |
+| ![Top languages by repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=filipeassad&theme=dark&bg_color=1b1040&border_color=986DFF&title_color=b794ff&text_color=ffffff&icon_color=986DFF&chart_color=b794ff) | ![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=filipeassad&theme=dark&bg_color=1b1040&border_color=986DFF&title_color=b794ff&text_color=ffffff&icon_color=986DFF&chart_color=b794ff) |
+
 ### Featured projects
 
 | Project | Description | Stack |
@@ -40,8 +46,3 @@ I enjoy backend development, distributed systems, and understanding how things w
 | [birthday-notification](https://github.com/filipeassad/birthday-notification) | Offline desktop app that runs in the system tray and sends native OS notifications when someone's birthday is coming up. | Electron, React, TypeScript, SQLite, Tailwind CSS |
 | [imovel-pantanal](https://github.com/filipeassad/imovel-pantanal) | Real estate platform for Corumbá and Ladário (MS): catalog with filters, favorites, WhatsApp contact and a dashboard for agents to manage listings and photos. | React, Vite, React Router |
 | [imovel-pantanal-server](https://github.com/filipeassad/imovel-pantanal-server) | REST API for Imóveis Pantanal: JWT auth with roles, listings CRUD with filters and pagination, favorites and photo upload to object storage. | Node.js, Express, PostgreSQL, Prisma, Cloudflare R2, Swagger |
-
-### GitHub stats
-
-| ![Filipe's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=filipeassad&theme=dark&bg_color=1b1040&border_color=986DFF&title_color=b794ff&text_color=ffffff&icon_color=986DFF&chart_color=b794ff) | ![Filipe's GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=filipeassad&theme=dark&bg_color=1b1040&border_color=986DFF&title_color=b794ff&text_color=ffffff&icon_color=986DFF&chart_color=b794ff) |
-| :-: | :-: |
